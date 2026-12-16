@@ -5,7 +5,17 @@ using System;
         return a - b;
     }
        static void Main() {
-        Console.WriteLine("Калькулятор v2.0-FINAL")
-           Console.WriteLine($"Разность: {Subtract(30,12)"});
+        Console.WriteLine("Калькулятор v2.0-FINAL");
+        Console.Write("Введите первое чсило: ");
+        int a =int.Parse(Console.ReadLine());
+        Console.Write("Введите второе чсило: ");
+        int b = int.Parse(Console.ReadLine());
+        Console.Write("Выберите операцию (+, -, *): ");
+        string op = Console.ReadLine();
+        
+        if (op == "+") Console.WriteLine($"Результат: {a +b}");
+        else if (op == "-") Console.WriteLine($"Результат: {Subtract(a, b)}");
+        else if (op == "*") Console.WriteLine($"Результат: {a * b}");
+        else Console.WriteLine("Неизвестная операция");
        }
    }
